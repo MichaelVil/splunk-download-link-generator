@@ -2,6 +2,8 @@
 
 An interactive Bash script to resolve **Splunk Enterprise** and **Splunk Universal Forwarder** versions (`8`, `9`, `10`, or `latest`), look up corresponding build hashes from community-maintained lists, and generate direct `download.splunk.com` URLs for Linux `.tgz`, `.rpm`, and `.deb` packages.
 
+> **Platform Scope:** Currently, this script generates download URLs for **Linux** builds only. Support for additional operating systems (such as macOS, Windows, FreeBSD and etc.) is planned for future releases.
+
 ## Features
 
 - **Splunk Enterprise & Universal Forwarder Support:** Choose between **Splunk Enterprise** (`products/splunk`) and **Splunk Universal Forwarder** (`products/universalforwarder`) while sharing the same version-linked build hash lookup.
